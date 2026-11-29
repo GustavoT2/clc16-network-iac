@@ -60,7 +60,7 @@
 #     <!DOCTYPE html>
 #     <html lang="pt-BR">
 #     <head><meta charset="utf-8"><title>CLC 16</title></head>
-#     <body><h1>CHEGUEI ATÉ AQUI - Vinicius Cavalcanti - CLC 16</h1></body>
+#     <body><h1>CHEGUEI ATÉ AQUI - Gustavo Bego - CLC 16</h1></body>
 #     </html>
 #     HTML
 #   EOF

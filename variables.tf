@@ -5,7 +5,7 @@ variable "env" {
 
 variable "vpc_name" {
     type = string
-    default = "vinicius-tf"
+    default = "gustavo-tf"
 }
 
 variable "pub_subnet_1a_name" {
